@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Lint toolchain: eslint 10 and its plugins (dev only). `eslint-plugin-import` (no eslint 10 release) replaced by
+  `eslint-plugin-import-x` with the same rules; `eslint-plugin-react` wrapped with `@eslint/compat` and an npm
+  override of its eslint peer; `argsIgnorePattern: '^_'` on `no-unused-vars`. No app code change.
+
 ### Added
 
 - **Deploy script and CI** (2026-11-27): `npm run deploy` (`scripts/deploy.sh`) deploys `main` to gh-pages from a
