@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+### Security
+
+- **vite 5.4.21 -> 6.4.6** (dev only, esbuild 0.21.5 -> 0.25.12 with it): fixes the Dependabot high GHSA-587h-7wmj-h5pm
+  and the other vite advisories up to 6.4.3. No config change; build and backloop dev server checked.
+
 ### Changed
 
 - Lint toolchain: eslint 10 and its plugins (dev only). `eslint-plugin-import` (no eslint 10 release) replaced by
