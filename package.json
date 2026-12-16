@@ -42,7 +42,10 @@
     "eslint-plugin-react": {
       "eslint": "$eslint"
     },
-    "backloop.dev": "git+https://github.com/perki/backloop.dev-node.git#v5.2.1"
+    "backloop.dev": "git+https://github.com/perki/backloop.dev-node.git#v5.2.1",
+    "globby": {
+      "glob": "^14.0.6"
+    }
   },
   "allowScripts": {
     "github:perki/backloop.dev-node": true
